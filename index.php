@@ -1,9 +1,9 @@
 <?php
 session_start();
-$host = "192.168.100.88";
+$host = "127.0.0.1";
 $dbname = "tester_blog1";
-$username = "tester";
-$password = "tester";
+$username = "root";
+$password = "";
 $prispevky = null;
 try {
     $dsn = "mysql:host=$host;dbname=$dbname";
